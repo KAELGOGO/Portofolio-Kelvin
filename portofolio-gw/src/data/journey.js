@@ -91,8 +91,8 @@ export const journey = [
   {
     id: "school",
     year: "2021-2024",
-    title: "Vocational high school",
-    place: "SMK Negeri 1 Manggar, Belitung Timur",
+    title: "High school, Science (IPA)",
+    place: "SMA Negeri 1 Manggar, Belitung Timur",
     description:
       "Where coding started. Algorithms, and a shot at OSN Informatika up to the provincial level.",
     image: sma,
