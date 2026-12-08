@@ -1,80 +1,98 @@
 ---
-version: alpha
-name: Kelvin Leandi - Portfolio
-description: A cool daylight portfolio. Slate-toned surfaces, white cards, soft corners and real photographs make the page feel like a person rather than a product. One cobalt accent marks what matters. Nothing shouts. Light mode only, on purpose.
+version: beta-2
+name: Kelvin Leandi - Portfolio v2, direction B ("Minimal but alive")
+description: A monochrome portfolio that feels like a person. A grey canvas, near-black ink and no accent colour, but carried by a big black-and-white portrait, image-first project cards with illustrated covers, and very little text. The headline arrives in grey and resolves to sharp ink. Calm, plain, fast, and personal.
 colors:
-  canvas: "#F7F8FA"
-  surface: "#FFFFFF"
-  surface-tint: "#EDF0F4"
-  line: "#DFE3E9"
-  ink: "#0F172A"
-  body: "#475569"
-  muted: "#5B6B7C"
-  primary: "#1D4ED8"
-  primary-hover: "#1A44B8"
-  primary-soft: "#E4EBFC"
-  on-primary: "#FFFFFF"
-  scrim: "#0B1220"
-  on-photo: "#FFFFFF"
+  canvas: "#EDEDED"
+  surface: "#F7F7F7"
+  paper: "#FFFFFF"
+  line: "#D4D4D4"
+  ink: "#0A0A0A"
+  body: "#3A3A3A"
+  muted: "#666666"
+  fog: "#A3A3A3"
+  tile-light: "#DCDCDC"
+  tile-mid: "#C9C9C9"
+  block: "#E6E6E6"
+  invert: "#0A0A0A"
+  on-invert: "#F2F2F2"
+  on-invert-muted: "#A3A3A3"
+  dark-canvas: "#121212"
+  dark-surface: "#1A1A1A"
+  dark-paper: "#222222"
+  dark-line: "#2E2E2E"
+  dark-ink: "#F2F2F2"
+  dark-body: "#C8C8C8"
+  dark-muted: "#8F8F8F"
+  dark-fog: "#5C5C5C"
+  dark-tile-light: "#262626"
+  dark-tile-mid: "#303030"
+  dark-block: "#333333"
 typography:
   display-xl:
-    fontFamily: "Plus Jakarta Sans, Inter, system-ui, sans-serif"
-    fontSize: 72px
-    fontWeight: 700
-    lineHeight: 1.05
-    letterSpacing: "-2px"
+    fontFamily: "Geist, system-ui, sans-serif"
+    fontSize: 76px
+    fontWeight: 600
+    lineHeight: 1.00
+    letterSpacing: "-3px"
   display-lg:
-    fontFamily: "Plus Jakarta Sans, Inter, system-ui, sans-serif"
-    fontSize: 44px
-    fontWeight: 700
+    fontFamily: "Geist, system-ui, sans-serif"
+    fontSize: 40px
+    fontWeight: 600
     lineHeight: 1.10
     letterSpacing: "-1.2px"
-  display-md:
-    fontFamily: "Plus Jakarta Sans, Inter, system-ui, sans-serif"
-    fontSize: 30px
+  card-title:
+    fontFamily: "Geist, system-ui, sans-serif"
+    fontSize: 22px
     fontWeight: 600
-    lineHeight: 1.20
-    letterSpacing: "-0.6px"
-  title:
-    fontFamily: "Plus Jakarta Sans, Inter, system-ui, sans-serif"
-    fontSize: 20px
-    fontWeight: 600
-    lineHeight: 1.35
-    letterSpacing: "-0.2px"
-  lead:
-    fontFamily: "Plus Jakarta Sans, Inter, system-ui, sans-serif"
+    lineHeight: 1.30
+    letterSpacing: "-0.4px"
+  hello:
+    fontFamily: "Geist, system-ui, sans-serif"
     fontSize: 20px
     fontWeight: 400
-    lineHeight: 1.60
+    lineHeight: 1.40
+    letterSpacing: "0px"
+  lead:
+    fontFamily: "Geist, system-ui, sans-serif"
+    fontSize: 20px
+    fontWeight: 400
+    lineHeight: 1.50
     letterSpacing: "-0.1px"
   body:
-    fontFamily: "Plus Jakarta Sans, Inter, system-ui, sans-serif"
+    fontFamily: "Geist, system-ui, sans-serif"
     fontSize: 17px
     fontWeight: 400
     lineHeight: 1.65
     letterSpacing: "-0.1px"
-  caption:
-    fontFamily: "Plus Jakarta Sans, Inter, system-ui, sans-serif"
-    fontSize: 14px
+  small:
+    fontFamily: "Geist, system-ui, sans-serif"
+    fontSize: 15px
     fontWeight: 400
     lineHeight: 1.50
     letterSpacing: "0px"
-  label:
-    fontFamily: "Plus Jakarta Sans, Inter, system-ui, sans-serif"
-    fontSize: 12px
-    fontWeight: 600
-    lineHeight: 1.20
-    letterSpacing: "0.6px"
-  micro:
-    fontFamily: "Plus Jakarta Sans, Inter, system-ui, sans-serif"
-    fontSize: 12px
+  caption:
+    fontFamily: "Geist, system-ui, sans-serif"
+    fontSize: 14px
     fontWeight: 400
     lineHeight: 1.40
     letterSpacing: "0px"
+  label:
+    fontFamily: "Geist Mono, ui-monospace, monospace"
+    fontSize: 12px
+    fontWeight: 500
+    lineHeight: 1.20
+    letterSpacing: "0.08em"
+  figure:
+    fontFamily: "Geist Mono, ui-monospace, monospace"
+    fontSize: 36px
+    fontWeight: 500
+    lineHeight: 1.00
+    letterSpacing: "-1px"
 rounded:
+  sm: 6px
   md: 12px
-  lg: 18px
-  xl: 24px
+  lg: 16px
   pill: 9999px
 spacing:
   xxs: 4px
@@ -83,296 +101,387 @@ spacing:
   md: 16px
   lg: 24px
   xl: 40px
-  xxl: 64px
-  block: 56px
+  xxl: 56px
+  section: 112px
+  section-mobile: 72px
 components:
   page-shell:
     backgroundColor: "{colors.canvas}"
-    textColor: "{colors.ink}"
+    textColor: "{colors.body}"
     typography: "{typography.body}"
-  sidebar-rail:
-    backgroundColor: "{colors.surface-tint}"
+  top-bar:
+    backgroundColor: "{colors.canvas}"
     textColor: "{colors.ink}"
     typography: "{typography.caption}"
-    width: 240px
-  tab-item:
-    backgroundColor: "{colors.surface-tint}"
+    height: 64px
+  hero-photo:
+    backgroundColor: "{colors.tile-mid}"
+    rounded: "{rounded.lg}"
+  status-chip:
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.ink}"
+    typography: "{typography.caption}"
+    rounded: "{rounded.pill}"
+    padding: 10px 16px
+  hero-headline:
+    backgroundColor: "{colors.canvas}"
+    textColor: "{colors.ink}"
+    typography: "{typography.display-xl}"
+  stat:
+    backgroundColor: "{colors.canvas}"
+    textColor: "{colors.ink}"
+    typography: "{typography.figure}"
+  work-card:
+    backgroundColor: "{colors.canvas}"
+    textColor: "{colors.ink}"
+    typography: "{typography.card-title}"
+  work-cover:
+    backgroundColor: "{colors.tile-light}"
+    rounded: "{rounded.lg}"
+  also-pill:
+    backgroundColor: "{colors.canvas}"
+    textColor: "{colors.ink}"
+    typography: "{typography.caption}"
+    rounded: "{rounded.pill}"
+    padding: 0px 16px
+  journey-node:
+    backgroundColor: "{colors.canvas}"
+    textColor: "{colors.ink}"
+    typography: "{typography.body}"
+  photo-mosaic:
+    backgroundColor: "{colors.tile-mid}"
+    rounded: "{rounded.md}"
+  now-chip:
+    backgroundColor: "{colors.surface}"
     textColor: "{colors.body}"
     typography: "{typography.caption}"
-    rounded: "{rounded.md}"
-    padding: 12px 14px
-  tab-item-active:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.primary}"
-    typography: "{typography.caption}"
-    rounded: "{rounded.md}"
-    padding: 12px 14px
+    rounded: "{rounded.pill}"
+    padding: 8px 14px
+  contact-block:
+    backgroundColor: "{colors.invert}"
+    textColor: "{colors.on-invert}"
+    typography: "{typography.display-xl}"
   button-primary:
-    backgroundColor: "{colors.primary}"
-    textColor: "{colors.on-primary}"
-    typography: "{typography.body}"
+    backgroundColor: "{colors.ink}"
+    textColor: "{colors.canvas}"
+    typography: "{typography.caption}"
     rounded: "{rounded.pill}"
-    padding: 14px 24px
-  button-primary-hover:
-    backgroundColor: "{colors.primary-hover}"
-    textColor: "{colors.on-primary}"
-    typography: "{typography.body}"
-    rounded: "{rounded.pill}"
-    padding: 14px 24px
+    padding: 0px 24px
   text-link:
     backgroundColor: "{colors.canvas}"
-    textColor: "{colors.primary}"
-    typography: "{typography.body}"
-  text-link-hover:
-    backgroundColor: "{colors.canvas}"
-    textColor: "{colors.primary-hover}"
-    typography: "{typography.body}"
-  doc-item:
-    backgroundColor: "{colors.surface}"
     textColor: "{colors.ink}"
-    typography: "{typography.title}"
-    rounded: "{rounded.lg}"
-    padding: 20px
-  row-item:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.ink}"
-    typography: "{typography.title}"
-    rounded: "{rounded.lg}"
-    padding: 20px
-  tag-chip:
-    backgroundColor: "{colors.surface-tint}"
-    textColor: "{colors.body}"
-    typography: "{typography.micro}"
-    rounded: "{rounded.pill}"
-    padding: 4px 10px
-  skill-row:
-    backgroundColor: "{colors.surface-tint}"
-    textColor: "{colors.ink}"
-    typography: "{typography.title}"
-    rounded: "{rounded.md}"
-    padding: 14px 16px
-  badge-soft:
-    backgroundColor: "{colors.primary-soft}"
-    textColor: "{colors.primary-hover}"
-    typography: "{typography.label}"
-    rounded: "{rounded.pill}"
-    padding: 6px 14px
-  gallery-overlay:
-    backgroundColor: "{colors.scrim}"
-    textColor: "{colors.on-photo}"
-    typography: "{typography.body}"
-  gallery-panel:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.ink}"
-    typography: "{typography.display-md}"
-    rounded: "{rounded.xl}"
-    padding: 32px
-  gallery-photo:
-    backgroundColor: "{colors.scrim}"
-    textColor: "{colors.on-photo}"
     typography: "{typography.caption}"
-    rounded: "{rounded.md}"
-    padding: 0px
-  ambient-backdrop:
-    backgroundColor: "{colors.canvas}"
-    textColor: "{colors.ink}"
-    typography: "{typography.micro}"
-  caption-text:
-    backgroundColor: "{colors.canvas}"
-    textColor: "{colors.muted}"
-    typography: "{typography.micro}"
   hairline:
     backgroundColor: "{colors.line}"
     height: 1px
-  music-dock:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.ink}"
-    typography: "{typography.micro}"
-    rounded: "{rounded.lg}"
-    padding: 16px
 ---
 
 ## Overview
 
-This is the personal site of a Computer Science student applying for AI/ML internships. The reader is a recruiter or an engineer who gives a link under ten seconds. The site has to make the strongest proof visible fast, and it has to make him look like someone pleasant to work with.
+This is the personal site of **Kelvin Leandi**: Computer Science student at BINUS University (semester 5), part-time maths and science tutor at HelpMate for elementary and junior high students, and from March 2027 an IT Business Analyst intern. He wants to be known as an **analyst who builds**: someone who looks at a messy situation, studies it until it makes sense, then builds or recommends the fix.
 
-The direction is **cool daylight**. Paper-toned backgrounds (`{colors.canvas}`), white cards, soft corners, and real photographs shown bright and clean. There is no dark mode, no glass, no glow. The page should read the way a friendly, organised person would hand you their work: plainly, with the good stuff on top.
+The readers are general: recruiters, potential clients, the tech community, friends and family. **The five-second test** is the brief:
 
-The tone matters as much as the palette. This is a student. **Confident, not boastful.** Facts stated plainly beat adjectives. "3rd place, Samsung Solve For Tomorrow 2025" is stronger than "passionate award-winning innovator", and it is the kind of line a humble person can say out loud without flinching.
+> Within five seconds of landing, a stranger can say who Kelvin is, what kind of work he does, and what proves it.
+
+**Direction B, "minimal but alive", was chosen on 2026-12-08** over direction A (a monochrome, text-led single page). Kelvin's verdict on A: too plain, too much text, and it did not feel like him. B keeps A's palette and calm, and fixes those three things:
+
+| Problem with A | What B does |
+|---|---|
+| Too plain | A big black-and-white portrait leads the hero. Every project is an image-first card with a large illustrated cover. A live status chip and the headline reveal give the page a pulse. |
+| Too much text | One line per project. Experience becomes a horizontal journey with a few words per step. No paragraphs on the home page except two sentences in About. No skills list. |
+| Did not feel like him | It opens with "Hi, I'm Kelvin." A photo mosaic (MC, teaching, the Samsung stage), small personal chips (Mandopop), his own words about liking learning and quiet days, and a journey that ends in "Still being written". |
+
+**Three words for the personality: calm, analytical, driven** (*tenang, menganalisis, pengejar*). Calm is space and a single soft motion. Analytical is numbers in mono and covers that show method (a schedule, a pipeline of tickers, hand landmarks). Driven is the open "Next" step on the journey.
 
 **Key characteristics**
 
-- **Cool paper, not stark white.** `{colors.canvas}` is a cool off-white; pure white is reserved for cards so they lift off the page.
-- **One accent, cool.** Cobalt (`{colors.primary}`) marks the action, the active tab, and the emphasis half of a headline. Nothing else is coloured.
-- **Soft corners, soft shadows.** `{rounded.md}` to `{rounded.xl}`, and shadows tinted to the ink rather than plain black. Hard edges and black shadows read corporate.
-- **Content photographs are shown, not styled.** Bright, natural, `{rounded.lg}`, with a caption. The one exception is `{component.ambient-backdrop}`, which is blurred so hard it becomes texture.
-- **The shell is a tab editor.** Five tabs (Bio, Journey, Projects, Skills, Achievements) in a persistent rail, each deep-linkable by hash.
-- **Evidence lives in a gallery.** Every project, journey entry and award opens `{component.gallery-modal}` with its photographs, title, one-line description and date.
-- **Plain language, and no explaining the interface.** No jargon, no superlatives, no em-dashes, and no helper text telling the reader which key to press.
-- **Light mode only.** This is a deliberate decision, not an omission: the photographs are the colour on this page and a dark shell would fight them.
+- **Grey canvas, black ink, no accent colour.** Black, white and grey are his colours. Emphasis comes from size, weight 600 and ink against grey.
+- **Image first.** Pictures carry the page; text labels them. The portrait is the largest thing in the first viewport.
+- **Illustrated covers, not screenshots.** Project covers are drawn in HTML and SVG from real facts about each project: crisp at any size, light to load, and they never leak private data. Real screenshots (with demo data) live inside case studies.
+- **Photos in black and white** on the home page. Inside case studies, photos show in colour, because there they are evidence.
+- **Numbers in mono.** Every rank, count and year is set in Geist Mono.
+- **The headline resolves from grey to ink.** The one signature motion. The palette is the metaphor; the copy never explains it.
+- **Plain language.** Facts, short sentences, no superlatives, no dashes in visible copy, no copy that explains the interface.
+- **Fast.** Static, light, quick on a phone on 4G.
+
+**What changes from v1 (the current tab app)**
+
+- Five-tab shell with a side rail → one scrolling home page plus case-study pages.
+- "AI & Computer Vision" positioning → analyst who builds, across three tracks.
+- Slate and cobalt → monochrome. Plus Jakarta Sans → Geist and Geist Mono.
+- Rotating blurred backdrop and music dock → removed. Music was decoration by his own words; Mandopop survives as one small chip.
+- Self-rated skill levels → removed from the site. Projects are the evidence; the full toolkit lives in the CV.
+- HelpMate system and the research paper → added as flagship work.
+- "Open to internship" → removed. The upcoming IT Business Analyst internship is added, with the company name, only when it starts in March 2027.
 
 ## Colors
 
-- **Canvas** (`{colors.canvas}` - #F7F8FA): Cool paper. The page background everywhere.
-- **Surface** (`{colors.surface}` - #FFFFFF): Cards, the gallery panel, the active tab. Pure white so cards read as raised without needing a heavy border.
-- **Surface Tint** (`{colors.surface-tint}` - #EDF0F4): The pale slate used for the rail, skill rows and chips. A touch cooler and quieter than the canvas.
-- **Line** (`{colors.line}` - #DFE3E9): The single border tone. 1px, on cards and chips.
-- **Ink** (`{colors.ink}` - #0F172A): Headings and primary labels. A cool near-black (slate), never `#000`.
-- **Body** (`{colors.body}` - #475569): Paragraphs, descriptions, tab labels. 7.4:1 on canvas, comfortable at 17px.
-- **Muted** (`{colors.muted}` - #5B6B7C): Captions, timestamps, photo counts. 5.3:1 on canvas, above WCAG AA.
-- **Primary** (`{colors.primary}` - #1D4ED8): The single accent. The CV button, links, the active tab, the emphasis phrase in a headline. 4.7:1 on canvas, so it is safe as link text at body size.
-- **Primary Hover** (`{colors.primary-hover}` - #1A44B8): One step deeper for hover, and the text tone inside a `{component.badge-soft}`.
-- **Primary Soft** (`{colors.primary-soft}` - #E4EBFC): The cool tint behind the quiet cobalt moments (gallery close control hover, and the one `{component.badge-soft}` per panel). Never used as a section background.
-- **On Primary** (`{colors.on-primary}` - #FFFFFF): Text on cobalt fills. 5.0:1, passes AA.
-- **Scrim** (`{colors.scrim}` - #0B1220): The deep slate used only inside `{component.gallery-overlay}`.
-- **On Photo** (`{colors.on-photo}` - #FFFFFF): Text on a photographic scrim.
+Text pairs are measured against `{colors.canvas}` (#EDEDED) unless noted.
+
+- **Canvas** (#EDEDED): the page background.
+- **Surface** (#F7F7F7): now chips. 5.4:1 for muted text.
+- **Paper** (#FFFFFF): the status chip, the app window inside the HelpMate cover. Never a section background.
+- **Line** (#D4D4D4): 1px borders, journey line, also-pills.
+- **Ink** (#0A0A0A): headlines, titles, figures, links, primary button. 16.9:1.
+- **Body** (#3A3A3A): paragraphs. 9.7:1.
+- **Muted** (#666666): labels, captions, one-line descriptions. 4.9:1.
+- **Fog** (#A3A3A3): transitional only (start of the headline reveal) and the dashed "Next" step. Never the resting colour of text a reader needs.
+- **Tile Light** (#DCDCDC) and **Tile Mid** (#C9C9C9): backgrounds of covers, the portrait slot and mosaic tiles. Alternating them gives the grid rhythm without colour. Text on Tile Mid uses Body (7.3:1), never Muted.
+- **Block** (#E6E6E6): neutral blocks inside the HelpMate cover illustration.
+- **Invert** (#0A0A0A) with **On Invert** (#F2F2F2, 17:1) and **On Invert Muted** (#A3A3A3, 7.9:1): the research cover and the contact block, the two places the colours flip.
+
+**Dark mode** follows the system setting, no toggle, using the `dark-*` tokens. Invert flips to light (#F2F2F2 fill, #121212 text) so the contact block and the research cover still stand apart. *Open question: keep dark mode, or ship light only?*
 
 ## Typography
 
-One family, four weights. **Plus Jakarta Sans** is friendly, slightly rounded, and made by an Indonesian foundry, which suits a portfolio that is proud of where it comes from without making a speech about it. It is loaded from Google Fonts in `index.html`.
+**Geist** for reading, **Geist Mono** for labels and figures, both variable fonts from Google Fonts.
 
 | Token | Size | Weight | Line height | Tracking | Use |
 |---|---|---|---|---|---|
-| `{typography.display-xl}` | 72px | 700 | 1.05 | -2px | The greeting on the Bio tab, from `lg` up |
-| `{typography.display-lg}` | 44px | 700 | 1.10 | -1.2px | Tab panel headlines, from `sm` up |
-| `{typography.display-md}` | 30px | 600 | 1.20 | -0.6px | Gallery modal titles, the lead achievement title |
-| `{typography.title}` | 20px | 600 | 1.35 | -0.2px | Card and row titles |
-| `{typography.lead}` | 20px | 400 | 1.60 | -0.1px | The one supporting line under the greeting |
-| `{typography.body}` | 17px | 400 | 1.65 | -0.1px | Default paragraph |
-| `{typography.caption}` | 14px | 400 | 1.50 | 0px | Descriptions, tab labels |
-| `{typography.label}` | 12px | 600 | 1.20 | 0.6px | Small uppercase labels |
-| `{typography.micro}` | 12px | 400 | 1.40 | 0px | Photo captions, photo counts, fine print |
+| `display-xl` | 76px (44px below 640px) | 600 | 1.00 | -3px | Hero headline, "Let's talk." |
+| `display-lg` | 40px (30px below 640px) | 600 | 1.10 | -1.2px | Section headings |
+| `card-title` | 22px | 600 | 1.30 | -0.4px | Work card titles |
+| `hello` | 20px | 400 | 1.40 | 0 | "Hi, I'm Kelvin." in muted |
+| `lead` | 20px | 400 | 1.50 | -0.1px | The one line under the headline |
+| `body` | 17px | 400 | 1.65 | -0.1px | About paragraph, case-study text |
+| `small` | 15px | 400 | 1.50 | 0 | Work card one-liners |
+| `caption` | 14px | 400 | 1.40 | 0 | Nav, buttons, chips, stat captions |
+| `label` | 12px mono | 500 | 1.20 | 0.08em | Uppercase labels: card tracks, cover text |
+| `figure` | 36px mono | 500 | 1.00 | -1px | Hero stats |
 
 **Rules**
 
-- Body is 17px. It stays 17px on mobile; do not shrink it to fit.
-- Weight 700 is for headlines only. Body emphasis uses 600. There is no 800 or 900 in this system.
-- Line height on body is generous (1.65). Tight leading plus a paper-toned background starts to feel cramped.
-- Sentence case for headlines. All-caps is limited to `{typography.label}` and `{typography.micro}` labels, and no more than one per panel.
-- These nine tokens are the whole scale (they are defined in `tailwind.config.js`). If a size is needed that is not here, the system changes first and the code follows.
+- 600 is the heaviest weight anywhere.
+- Sentence case for headings. Uppercase only in `label`, in mono.
+- Figures use `font-variant-numeric: tabular-nums`.
+- Body stays 17px on mobile.
 
 ## Layout
 
-- **Base unit:** Tailwind's default 4px scale. Structure snaps to 4 / 8 / 12 / 16 / 24 / 40 / 64, and `{spacing.block}` (56px) is the gap above a new block inside a panel.
-- **Shell and tabs.** Desktop (>=1024px): a 240px rail on the left holding the wordmark, the five tab buttons and the social icons; the panel fills the rest. Below 1024px: a 56px top bar with the wordmark and socials, plus a fixed bottom tab bar. The panel scrolls; the shell does not.
-- **The five tabs, in this order:** Bio, Journey, Projects, Skills, Achievements. Bio opens by default.
-- **Bio is the front door.** It holds the portrait, the greeting, one positioning line, the CV action, and **three highlight rows** (GestiTalk, the Samsung award, the tutoring role) that jump to the tab that owns the detail. The proof must be visible without leaving the first tab.
-- **Tabs are routed.** Each tab owns a hash (`#bio`, `#journey`, `#projects`, `#skills`, `#achievements`). Loading a URL with a hash lands on that tab, and the hash updates on every switch, so any tab can be pasted into a chat.
-- **Content width:** prose locks at 56 characters; panel content locks at 1080px; the shell at 1440px.
-- **Viewport:** the shell uses `min-h-[100dvh]` and, on desktop, `h-[calc(100dvh-2.5rem)]`, never `100vh`, so mobile browser chrome cannot jump the layout.
-- **Mobile:** one column, bottom tab bar with icon plus label. Nothing important may live only in a hover state. The music dock is desktop only.
+**Structure**
+
+```
+/                       Home (single scroll)
+/work/helpmate          Case study: HelpMate scheduling system
+/work/indofinbert       Case study: the IndoFinBERT-BiLSTM research paper
+GestiTalk               Links out to its own live site
+```
+
+**Home, top to bottom**
+
+1. **Top bar** (64px): `Kelvin Leandi` left; `Work`, `About`, `Contact` and a filled `CV` pill right. On mobile: name and `CV` only.
+2. **Hero** (must pass the five-second test at 390x844 and 1440x900):
+   - Left: `{component.hero-photo}`, 4:5, up to 440px wide, black and white, with a `{component.status-chip}` overlapping its bottom-left corner ("Tutoring at HelpMate", with a pulsing dot).
+   - Right: "Hi, I'm Kelvin." (`hello`, muted), the headline "I find clarity in the grey." (`display-xl`), one line "An analyst who builds. Computer Science at BINUS." (`lead`), the `Download CV` button and three text links (LinkedIn, GitHub, Email), then three `{component.stat}`s.
+   - On mobile the photo stacks above the text at full width, cropped to 4:3 so the headline stays in the first screen. See Phone layout.
+3. **Selected work**: heading plus a mono label (`REAL USERS · REAL DATA · LIVE APPS`), then three `{component.work-card}`s in a row (one column below 700px), then an `ALSO` row of `{component.also-pill}`s for smaller projects.
+4. **The path so far**: six `{component.journey-node}`s on one horizontal line, wrapping on small screens. The last node is dashed: `NEXT · Still being written`.
+5. **A bit about me**: `{component.photo-mosaic}` (three portrait tiles, the middle one offset 32px down) beside a two-sentence bio and up to three `{component.now-chip}`s.
+6. **Contact**: `{component.contact-block}`, full bleed, with the sign-off and footer line inside it.
+
+**Grid and widths**
+
+- Content max width 1200px, centred, 24px gutters (16px below 400px).
+- Sections are separated by 112px (72px below 768px).
+- Base unit 4px; structure snaps to 4 / 8 / 12 / 16 / 24 / 40 / 56.
+- No horizontal scroll at any width. Nothing important only on hover.
+
+### Phone layout (below 640px, designed at 390x844)
+
+The phone is where the five-second test is hardest, so it has its own rules. Mocked up as "B: phone, full scroll" on the canvas.
+
+- **First screen (must fit above 844px, measured about 750px):** top bar with name and a filled `CV` pill; the portrait full width at 4:3 with the status chip inside its bottom-left corner; "Hi, I'm Kelvin." at 17px; the headline at 44px (two lines); the one line at 17px; a full-width 48px `Download CV` button; LinkedIn, GitHub and Email centred under it; then the three stats in a three-column row (figures 28px, captions 12px on two lines) under a hairline.
+- **Top bar** drops the section links. The page is short enough to scroll.
+- **Work cards** stack in one column, 40px apart, with **1:1 covers** instead of 4:5 so three cards do not become an endless scroll. Cover type scales down (tickers 56px, labels 10px). Card titles 20px.
+- **Also pills** go full width, one per line, 44px tall, arrow on the right.
+- **The path so far** turns vertical: a 1px line on the left, dots on the line, year and a few words beside each.
+- **Photo mosaic** stays three across (about 107px wide each), middle tile 24px lower, captions shortened (`ON STAGE`, `TEACHING`, `SAMSUNG SFT`).
+- **Section headings** 30px; sections 72px apart.
+- **Contact:** "Let's talk." at 44px, email at 22px, footer lines stacked.
+- Every tap target is at least 44px tall.
 
 ## Elevation & Depth
 
-| Level | Treatment | Use |
-|---|---|---|
-| Flat | no shadow, 1px `{colors.line}` | cards and rows at rest, skill rows, chips |
-| Lift | `0 1px 2px rgba(15,23,42,0.04)`, `0 6px 16px rgba(15,23,42,0.06)` | card, row and doc-item hover, the active tab |
-| Float | `0 2px 6px rgba(15,23,42,0.06)`, `0 20px 48px rgba(15,23,42,0.12)` | gallery panel, music dock |
-
-**Shadow philosophy.** Shadows are tinted to the ink (`rgba(15,23,42,...)`), never plain black: a black shadow on a cool page reads as dirt. Depth is mostly carried by the surface change (canvas to white) and the 1px line. Shadow is reserved for hover and for the two genuinely floating elements: the gallery panel and the music dock.
+No shadows. Depth comes from tile tones, the paper chip on the photo, and the two inverted blocks. The only box-shadow on the site is the status dot's pulse ring. Focus ring: 2px ink outline at 2px offset on every interactive element.
 
 ## Shapes
 
-| Token | Value | Tailwind | Use |
-|---|---|---|---|
-| `{rounded.md}` | 12px | `rounded-[12px]` | tab items, skill rows, gallery thumbnails |
-| `{rounded.lg}` | 18px | `rounded-[18px]` | cards, rows, photographs, music dock |
-| `{rounded.xl}` | 24px | `rounded-[24px]` | gallery panel, the desktop shell |
-| `{rounded.pill}` | 9999px | `rounded-full` | buttons, chips, the play control |
+| Token | Value | Use |
+|---|---|---|
+| `sm` | 6px | blocks inside cover illustrations |
+| `md` | 12px | mosaic tiles |
+| `lg` | 16px | hero photo, work covers |
+| `pill` | 9999px | buttons, chips, also-pills |
 
-**Image geometry.** Portrait at the top of Bio, `{rounded.lg}`. Card and gallery imagery at 16:10 and 16:9, `{rounded.lg}` and `{rounded.md}`. There is no shared image component: every image sits in a fixed-aspect wrapper with `object-cover`, `loading="lazy"` and `decoding="async"`, except the portrait and the backdrop, which load eagerly because they are above the fold. No component applies its own filter.
+**Images**: portrait 4:5, work covers 4:5, mosaic 3:4. Every image sits in a fixed-aspect wrapper with `object-cover`; all but the portrait load lazily. AVIF first, WebP fallback.
 
 ## Motion
 
 | Token | Duration | Easing | Use |
 |---|---|---|---|
-| `motion.enter` | 400ms | `cubic-bezier(0.16, 1, 0.3, 1)` | panel switch, gallery entry |
-| `motion.hover` | 180ms | `ease-out` | hover, focus, tab changes |
-| `motion.photo` | 300ms | `ease-out` | image hover scale, thumbnail promote |
+| `motion.clarity` | 600ms | `cubic-bezier(0.16, 1, 0.3, 1)` | Headline grey-to-ink reveal |
+| `motion.cover` | 400ms | `cubic-bezier(0.16, 1, 0.3, 1)` | Work cover scale on hover |
+| `motion.hover` | 160ms | `ease-out` | Arrows, links, colour changes |
+| `motion.pulse` | 1600ms loop | `ease-out` | Status dot ring |
 
-- Panel switches crossfade with a 12px rise, once per switch. No slide, no horizontal push.
-- The Bio greeting and its supporting line fade up 10px in 500ms on mount. They are **plain text in the first paint**: no typewriter, so the name is in the DOM and in the page title immediately.
-- Hover lift is 2px at most, and image scale is 1.03 at most. Playful overshoot is off-brand here; this page is calm.
-- The gallery fades in and rises 16px. It never scales open.
-- **The ambient backdrop rotates every 5 seconds** on a 1200ms crossfade. It pauses when the document is hidden (`visibilitychange`) and, under `prefers-reduced-motion`, it never starts and the first photograph stays as a still frame.
-- **The shell never becomes translucent.** The rail and the panel sit at 100% opacity above the backdrop. That single rule is what lets the rotation run without ever costing readability.
-- No photograph is ever placed behind text *inside* the panel. The backdrop is texture; content imagery lives in cards and galleries.
-- Respect `prefers-reduced-motion`: `MotionConfig reducedMotion="user"` plus the global block in `index.css` make every transition instant and stop the backdrop.
+- **Headline reveal, on load, once:** each word goes from fog with a 4px blur to ink, 50ms apart, under 700ms in total. Real text in the first paint.
+- **Work cards on hover:** the cover's inner content scales to 1.03 inside its clipped frame; the title arrow moves 3px. On touch screens nothing depends on this.
+- **Status dot:** a soft grey ring pulses outward every 1.6s. It is the only looping motion on the site.
+- Nothing else animates in. No parallax, no scroll-triggered slides, no rotating backgrounds.
+- **Reduced motion:** no reveal, no pulse, no scale.
 
 ## Components
 
-**`ambient-backdrop`** - the rotating photograph behind the whole shell, and the only piece of continuous motion on the site. Sixteen photographs, crossfading every 5 seconds.
+**`hero-photo`** - The largest element in the first viewport. Black and white (`filter: grayscale(1)`), `{rounded.lg}`, 4:5. Must be a real photograph of Kelvin; until then, a Tile Mid slot with a person outline and the label `YOUR PHOTO`.
 
-- Full viewport, `position: fixed`, `z-index: 0`, never scrolls, `aria-hidden`, `pointer-events-none`.
-- Treatment: `blur(18px) saturate(0.9)`, then a `{colors.canvas}` wash at 55%. Blurred this hard it reads as quiet texture rather than as a picture competing for attention, which is the entire point.
-- **Serve a downscaled copy.** `src/assets/backdrop/` holds 640px copies; at this blur radius they are indistinguishable from the originals at a fraction of the weight. Keep new entries at 640px wide.
-- Only the current frame and the outgoing one are mounted. There is no preload-ahead: the next photograph is fetched when the crossfade starts, and the frame fades in on its own `onLoad`.
-- Pauses on `visibilitychange`; never starts under `prefers-reduced-motion`.
-- The shell sits above it at 100% opacity. See Elevation & Depth: no glass.
+**`status-chip`** - Paper pill on the photo's bottom-left (16px inset). An 8px ink dot with the pulse, then one short fact in `caption`: what he is doing right now. Today "Tutoring at HelpMate"; from March 2027 "Analyst intern at [company]". Kept current or removed, never stale.
 
-**`sidebar-rail` / `tab-bar`** - the shell's navigation. Desktop: a 240px rail on `{colors.surface-tint}` with a 1px line on its right edge; wordmark at the top, five `{component.tab-item}` buttons in the middle, social icons and the music dock pinned to the bottom. Mobile: a 56px top bar with the wordmark and socials, plus a fixed bottom bar with the same five tabs at icon plus label, padded for `env(safe-area-inset-bottom)`. Active tab is `{component.tab-item-active}`: white fill, cobalt label, subtle lift, `aria-current="page"`. Panel switches crossfade in 400ms. The wordmark is plain text: `KELVIN.` No dot, no badge.
+**`stat`** - `figure` in ink above a two-line `caption` in muted. Exactly three. Each must be a real, checkable number.
 
-**`button-primary`** - the only high-emphasis action in a viewport. Cobalt fill, white label, pill radius. On this site that is Download CV, and nothing else. Hover steps to `{component.button-primary-hover}`.
+**`work-card`** - The whole card is one link. A 4:5 `{component.work-cover}`, then a track label (`label`, muted, for example `FULL-STACK · IN USER TESTING`), the title with an arrow (`card-title`; `↗` when it leaves the site), and one line in `small` muted. Nothing else: no chips, no paragraphs.
 
-**`text-link`** - cobalt, underlined on hover, using `{component.text-link-hover}` for the hover tone. Used for LinkedIn, GitHub, project live links and the music credit.
+**`work-cover`** - Illustrated, built in HTML and SVG from the project's real facts, never from invented data:
+- **HelpMate** (Tile Light): a paper app window cropped off the right and bottom edges, showing a week view with lesson blocks (Maths, Science) and a "Recap done" block. Generic labels only, no names.
+- **Research paper** (Invert): `NEWS SENTIMENT → VOLATILITY` label, the three tickers stacked large in mono (BBCA, ANTM, BRPT), method pills (IndoFinBERT, BiLSTM, Granger).
+- **GestiTalk** (Tile Mid): the 21-point hand-landmark skeleton drawn as lines and dots, labelled `BISINDO → TEXT AND SPEECH` and `21 LANDMARKS · REAL TIME`.
+Tiles alternate light, dark and mid so the row has rhythm without colour.
 
-**`doc-item`** - the clickable documentation entry, used for projects and the secondary achievements. White fill, `{rounded.lg}`, 1px line, a treated image at the top, title at `{typography.title}`, one line at `{typography.caption}`, optional `{component.tag-chip}` stack labels, and a photo-count indicator ("4 photos") in `{colors.muted}`. Hover lifts it 2px with the lift shadow and brightens the indicator to `{colors.primary}`. **The whole card is one button**, never a card containing a small separate link. Focus ring: 2px `{colors.primary}` outline at 2px offset.
+**`also-pill`** - Outlined pill, 40px tall, project name plus a few words and an arrow. For TUBRIS and GestiTalk IoT.
 
-**`row-item`** - the same idea as `doc-item` without the photograph: used for the Bio highlight rows and the Journey timeline. Image thumbnail at 74px on `sm` and up, label at `{typography.micro}`, title at `{typography.title}`, one line at `{typography.caption}`, and a photo count or an arrow at the end. The whole row is one button. A row never carries two actions.
+**`journey-node`** - A 1px top line with an 11px dot sitting on it (outlined; filled ink for the one biggest milestone, the Samsung award), a mono year, and two to six words in ink. The final node uses a dashed line and dot in fog.
 
-**`gallery-modal`** - the documentation popup, opened by activating any `{component.doc-item}` or `{component.row-item}`. This is where a claim becomes evidence, so it carries the most polish on the site.
+**`photo-mosaic`** - Three 3:4 tiles, black and white, each with a tiny mono caption in the bottom-left (`ON STAGE, MC`, `TEACHING`, `SAMSUNG SFT 2025`). The middle tile sits 32px lower. Photos showing students must be ones the bimbel and parents are fine with publishing, or left out.
 
-- **Overlay:** `{component.gallery-overlay}` at 55% opacity with `backdrop-filter: blur(6px)`. Light enough that the reader keeps their place in the tab behind it.
-- **Panel:** `{component.gallery-panel}`, centred, max-width 1040px, max-height 88vh, 32px padding, `{rounded.xl}`, float shadow. White, because the photographs are the only colourful thing in it.
-- **Header:** date or event at `{typography.label}` in `{colors.primary}`, title at `{typography.display-md}`, one line of description at `{typography.body}` in `{colors.body}`, close control pinned top-right.
-- **Body:** one hero photograph at 16:9, then a three-column grid of all photographs, each `{rounded.md}`. Selecting a thumbnail promotes it to hero and marks it with a 2px cobalt border. The hero caption sits under the image at `{typography.micro}`.
-- **Entry:** 400ms fade plus a 16px rise on `motion.enter`. Exit is a 200ms fade with no movement.
-- **Behaviour:** `Esc` closes. Clicking the overlay closes; clicking the panel does not. `Left` and `Right` move between photographs. Focus is trapped in the panel while open and returns to the triggering element on close. Body scroll is locked while open.
-- **Mobile:** a full-screen sheet (`h-full w-full`, no radius) with the same close control, the same thumbnail grid, and no swipe gesture. Nothing is hidden behind a gesture the reader cannot see.
-- **No helper text anywhere in here.** A control is either found, or it is the wrong control.
+**`now-chip`** - Surface pill: a mono label (`LISTENING`, `LEARNING`, `TEACHING`) and a value. Three at most.
 
-**`badge-soft`** - the cobalt-tinted label used for a single quiet highlight per panel. `{colors.primary-soft}` fill, `{colors.primary-hover}` text. Never more than one per panel. (On the shipped tabs the cobalt moment is carried by the active tab and the CV button; the tint itself is used behind the gallery close control on hover.)
+**`contact-block`** - Full-bleed invert. "Let's talk." in `display-xl`, the email large (28px), social links, then a hairline and the footer: "A human who learns and works to enjoy life." on the left, year and name on the right.
 
-**`tag-chip`** - surface-tint fill, `{rounded.pill}`, `{typography.micro}` in `{colors.body}`. For a project's stack, rendered from `tech` in `src/data/projects.js`. Not cobalt; cobalt is for action and proof.
+**`button-primary`** - Ink fill, canvas text, pill, 48px tall in the hero, 40px in the top bar. One per viewport.
 
-**`skill-row`** - surface-tint fill at `{rounded.md}`, skill name at `{typography.title}` on the left, level label at `{typography.caption}` in `{colors.body}` on the right, description below at `{typography.micro}`. Grouped under a `{typography.label}` heading. **No progress bars, no percentages.** The whole app uses one ordered scale: Familiar, Intermediate, Proficient, Advanced.
+**`text-link`** - Ink, underlined at rest when it sits in a row of links, so links are findable without colour.
 
-**`caption-text`** - `{typography.micro}` in `{colors.muted}`, under an image or a list row. A caption names what is in the photograph; it is never a decoration.
+## Case-study template
 
-**`hairline`** - the 1px `{colors.line}` rule that separates the rail from the panel and the mobile bars from the content. Structure only: it never decorates, and it is never stacked (no rule above *and* below a row).
+Both flagship pages share one skeleton. Unlike the home page, case studies can hold more text, but every section stays short. Each page ends with links back to Work and to the next case study.
 
-**`music-dock`** - desktop only, at the foot of the rail. Play/pause, track title, credit link, a seek bar and a volume bar (both real `input[type=range]`, both keyboard reachable). The player state is driven by the audio element's own events, so the button can never claim to be playing something that is silent.
+1. **Header:** track label, title (`display-lg`), one `lead` sentence, then a mono facts table: Role, Timeline, Team, Stack, Status, Link. The project's cover from the home page sits at the top, wide.
+2. **The problem.**
+3. **How I approached it:** the analysis, with one simple monochrome diagram.
+4. **What I built or found:** captioned images (colour) or one chart.
+5. **Results:** real numbers in `figure`. Unknown numbers are named as "being measured", never invented.
+6. **What I learned and what is next.**
+
+### `/work/helpmate`
+
+The story is **"I was one of the users, I noticed the problem, I analysed what everyone needed, I convinced the owner, and I built it."** Business analysis from start to finish.
+
+- **Problem:** tutors filled teaching recaps by hand in Google Sheets: slow, error-prone, hard to schedule from. Kelvin was one of those tutors.
+- **Approach:** pitched it to the owner, then mapped three roles. Students see their schedule. Tutors see their schedule and record what they taught. The admin creates and manages the schedule. Show a three-column role diagram and a before/after flow.
+- **Built:** a custom system shaped around how the bimbel already works, rather than making the bimbel adapt. Stack: *(confirm: Next.js, Node and Express, PostgreSQL, Prisma)*.
+- **Results:** in user testing with about 20 students and tutors and 1 admin *(confirm)*. Measure now, before launch: minutes per recap before and after, recap errors per month, sessions scheduled through the system.
+- **Learned:** custom means many revisions, and each round of feedback changed the product.
+
+**Showing private work safely:** no real names, schedules or contact details. Screenshots from a demo account with fake data, or blurred before export. Link only to the public landing page. Ask the owner's permission to name HelpMate and show screenshots. The requirement notes in Obsidian feed section 3; summarise, never paste.
+
+### `/work/indofinbert`
+
+**Title:** *IndoFinBERT-BiLSTM for Stock Volatility Prediction: A Case Study on BBCA, ANTM, and BRPT Using Massive Financial News Sentiment*
+
+- **Question:** does financial news sentiment move Indonesian stock prices, and can it help predict volatility?
+- **Data:** news scraped from Indonesian portals and labelled for sentiment; prices for BBCA, ANTM, BRPT. *(Fill in: article count, portals, date range.)*
+- **Method:** Granger causality; IndoFinBERT sentiment; BiLSTM volatility prediction.
+- **Findings:** *(fill in real results)*.
+- **One chart:** sentiment and volatility over time for one stock, two monochrome lines, direct labels.
+- **Role and status:** *(fill in Kelvin's part, venue or status, PDF or DOI, repository.)*
+
+## Content
+
+Copy is in English, matching the CV and his plan to work abroad. All copy lives in `src/data/`.
+
+**Hero**
+
+```
+Hi, I'm Kelvin.
+I find clarity in the grey.
+An analyst who builds. Computer Science at BINUS.
+
+[Download CV]  LinkedIn  GitHub  Email
+
+3rd    Samsung Solve For Tomorrow 2025
+~20    People using a system I built
+[N]k   News articles analysed
+
+Status chip: Tutoring at HelpMate
+```
+
+**Work cards**
+
+| Track label | Title | One line |
+|---|---|---|
+| FULL-STACK · IN USER TESTING | HelpMate scheduling system → | From my own pain as a tutor to a tool the bimbel uses. |
+| DATA & RESEARCH · PAPER | Does the news move stocks? → | Scraped, labelled and modelled Indonesian financial news. |
+| AI & COMPUTER VISION · LIVE APP | GestiTalk ↗ | Reads sign language through a phone camera. 3rd nationally. |
+
+**Also:** TUBRIS, TB detection on X-rays ↗ · GestiTalk IoT, on Arduino →
+
+**The path so far:** 2021 Coding starts in Belitung Timur · 2024 Computer Science at BINUS · 2025 Tutor at HelpMate, Freshmen Leader · 2025 3rd place, Samsung Solve For Tomorrow (filled dot) · 2026 MC for Bunga Rampai, KMBD BINUS · NEXT Still being written. From March 2027, the internship takes the place before NEXT.
+
+**A bit about me:** "From Belitung Timur, studying at BINUS. I like learning new things, quiet days, and figuring out what is really going on." Chips: `LISTENING` Mandopop · `LEARNING` *(fill in)* · `TEACHING` Maths and science.
+
+**Contact:** "Let's talk." · *(public email)* · LinkedIn, GitHub, Instagram · "A human who learns and works to enjoy life."
+
+**Not on the home page any more:** the detailed experience list, the skills list, the separate achievements section. The journey and the stats carry their shape; the detail lives in the CV and on LinkedIn.
+
+## Performance
+
+- Lighthouse 95 or above on mobile in all four categories.
+- LCP under 1.5s on a mid-range phone on 4G. The headline is text and must not wait for JavaScript; the portrait is preloaded and under 80KB.
+- Home page JavaScript under 100KB gzipped. The reveal and pulse are CSS; no animation library.
+- Covers are HTML and SVG, so the work section costs almost no image weight.
+- Two font files (Geist, Geist Mono), variable, Latin subset, preloaded, `font-display: swap`.
+- Mosaic and case-study photos under 150KB each, AVIF first.
+
+## Tech notes
+
+- Stay on React, Vite and Tailwind on Vercel, `lucide-react` for icons.
+- Add `react-router` for the case-study pages, with a Vercel rewrite so deep links load directly.
+- Tokens go into `tailwind.config.js` from this file. The system changes here first, then the code.
+- Domain: `kelvinleandi.dev` or `kelvinleandi.id`. Point it at the existing Vercel project and redirect the `vercel.app` address. Check registrar requirements first (`.id` may ask for identity documents).
+- Meta: title "Kelvin Leandi", a one-sentence description, a monochrome Open Graph image with the headline and portrait.
 
 ## Do's and Don'ts
 
 **Do**
 
-- Write like you would talk to the person reading it. Plain sentences, no superlatives.
-- Lead with proof on the Bio tab. GestiTalk and the Samsung placement must be reachable without leaving the first tab.
-- Show photographs bright and natural. The work is the interesting part, not the filter.
-- Keep one cobalt action per viewport.
-- Tint shadows to the ink. `rgba(15,23,42,...)`, never plain black.
-- Write real numbers and real names: "3rd place, Samsung Solve For Tomorrow 2025", not "award-winning innovator".
-- Put a live link on every project that has one, and a stack chip row on every project.
-- Fill the thin galleries. Several entries still carry one or two photographs where three would make the case.
-- Keep the hash in sync with the active tab so `#achievements` can be pasted into a chat.
-- Keep the copy in the data files (`src/data/`) and the layout in the components.
-- Run `npm run lint` and `npm run build` before calling a change done. Both must be clean.
+- Pass the five-second test on a phone before calling the hero done.
+- Let images lead and text label them.
+- Draw covers from real facts about each project.
+- Keep the status chip true today.
+- Use mono for every figure and date.
+- Keep copy in `src/data/` and layout in components.
+- Run `npm run lint` and `npm run build` before calling a change done.
 
 **Don't**
 
-- Don't bring back the blue-to-indigo gradients, the blurred colour blobs behind the portrait, or the white glass panels. That combination is the visual signature of a generated page.
-- Don't let the shell go translucent. The rail and the panel stay at 100% opacity above the ambient backdrop; a glass card floating on a rotating photograph is exactly what made the previous version tiring to read.
-- Don't let the backdrop become legible. If you can tell what is happening in the photograph behind the shell, the blur or the wash is too weak.
-- Don't use pure black text or plain grey shadows. Both look wrong on this paper tone.
-- Don't hide proof behind a second click when it can sit on the surface.
-- Don't use em-dashes or en-dashes in visible copy. Date ranges are written as "Since 2024" or "2021-2024".
-- Don't write copy that explains the interface. No "Esc to close", no "click to view", no "swipe to see more". A control is either found, or it is the wrong control.
-- Don't write copy about the design instead of the person. "Honest labels, no percentages." told the reader nothing and was removed; a subtitle may only restate scope or carry a fact.
-- Don't rewrite the intro line into a job-title summary. It stays as he says it: "A human who learns and works to enjoy life."
-- Don't use percentage skill bars, and don't mix two rating scales in one list.
-- Don't let a gallery become a photo dump. One to eight captioned photographs; thirty reads as an album, not as evidence.
-- Don't use words like passionate, ninja, guru, or rockstar. Say what you did.
-- Don't hand-roll SVG icons. The icon set is `lucide-react`, at 16-19px with the default stroke width. One family only.
-- Don't add dark mode by accident. Light only is a decision; if it ever changes, it changes here first.
+- Don't add an accent colour, gradients, glass, glows or shadows (the status pulse is the one exception).
+- Don't add paragraphs to the home page. If a card needs a second line, the first line is wrong.
+- Don't put invented data in a cover (no fake charts, no fake names).
+- Don't add looping motion beyond the status dot.
+- Don't explain the grey metaphor in copy.
+- Don't show private HelpMate data or photos of students without permission.
+- Don't use self-rated skill levels, bars or percentages.
+- Don't use em-dashes or en-dashes in visible copy. Date ranges are "Since 2024" or "2021-2024".
+- Don't write copy that explains the interface.
+- Don't use passionate, ninja, guru, rockstar, or any adjective a stranger could not check.
+
+## Open questions
+
+1. **Photos:** which portrait for the hero, and which three for the mosaic. They come from the repo's `src/assets` when coding starts.
+2. **Paper:** venue or status, link, article count, date range, key results, Kelvin's part.
+3. **HelpMate:** owner's permission to name it and show screenshots; exact user numbers; stack; landing page URL; whether a demo account with fake data is possible.
+4. **Email** to show publicly.
+5. **Dark mode:** keep (follows the system) or light only?
+6. **Now chips:** what goes under `LEARNING`.
+7. **Domain:** `.dev` or `.id`.
+8. **Phone layout of B:** mocked up on 2026-12-08 (see Phone layout). Confirm it with the real portrait in place, since the photo's crop decides how the first screen feels.
